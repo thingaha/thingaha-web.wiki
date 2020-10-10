@@ -60,4 +60,5 @@ Majority of the donators are from Japan and use JPY as currency while students b
 
 Admin should be able to manage (CRUD) individual extra-fund record. An extra-fund record contain month and amount left over from normal donation.
 
-
+## Sitemap for admin panel
+![Thingaha Admin Panel Sitemap](https://user-images.githubusercontent.com/5236293/95657037-3e448f80-0b4d-11eb-919e-c0d47958b8e3.png)
