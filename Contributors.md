@@ -6,4 +6,7 @@
 ## Backend
 * Ei Thingyan Moe
 * Min Thiri
+* Khine Wai Oo
+* Pin Maing Soe
 ## Mobile
+Su Thwe Thwe Tun
