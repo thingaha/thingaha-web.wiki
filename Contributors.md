@@ -9,5 +9,6 @@
 * Min Thiri
 * Khine Wai Oo
 * Pin Maing Soe
+* Thandar Khine Aye
 ## Mobile
 * Su Thwe Thwe Tun
