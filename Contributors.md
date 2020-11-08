@@ -10,5 +10,6 @@
 * Khine Wai Oo
 * Pin Maing Soe
 * Thandar Khine Aye
+* Inzali Naing
 ## Mobile
 * Su Thwe Thwe Tun
